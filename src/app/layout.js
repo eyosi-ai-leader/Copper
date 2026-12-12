@@ -6,6 +6,9 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import MobileBar from "@/components/layout/MobileBar";
 import AgeGate from "@/components/features/AgeGate";
+import { siteUrl } from "@/lib/seo";
+// ...and inside the metadata object, add:
+//   metadataBase: new URL(siteUrl),
 
 const fraunces = Fraunces({ subsets: ["latin"], variable: "--font-fraunces", display: "swap" });
 const instrument = Instrument_Sans({ subsets: ["latin"], variable: "--font-instrument", display: "swap" });

@@ -1,10 +1,23 @@
-export const metadata = { title: "Events" };
+import PageHeader from "@/components/layout/PageHeader";
+import { events } from "@/data/events";
+import EventRow from "@/components/cards/EventRow";
+import JsonLd from "@/components/seo/JsonLd";
+import { eventJsonLd } from "@/lib/seo";
+
+export const metadata = { title: "Events", description: "Dinners, masterclasses and live music." };
 
 export default function Page() {
   return (
-    <section className="mx-auto max-w-6xl px-6 py-24">
-      <h1 className="font-display text-5xl font-extrabold">Events</h1>
-      <p className="mt-4 text-mute">Coming soon.</p>
-    </section>
+    <>
+      <PageHeader title="Upcoming nights" lede="Book early. Dinners and masterclasses fill up." />
+      <section className="py-16">
+        <div className="mx-auto max-w-6xl border-t border-line px-6">
+          {events.map((e) => (
+            <EventRow key={e.slug} event={e} />
+          ))}
+        </div>
+      </section>
+      <JsonLd data={events.map(eventJsonLd)} />
+    </>
   );
 }
