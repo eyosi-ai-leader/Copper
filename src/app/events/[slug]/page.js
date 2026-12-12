@@ -28,8 +28,12 @@ export default async function Page({ params }) {
       <section className="mx-auto max-w-3xl px-6 py-16">
         <p className="text-xl">{e.description}</p>
         <div className="mt-8 flex gap-3">
-          <Link href="/book" className="rounded-full bg-lime px-6 py-3 font-semibold text-plum">Reserve a table</Link>
-          <Link href="/events" className="rounded-full border border-line px-6 py-3 font-semibold">All events</Link>
+          <Link href="/book" className="rounded-full bg-lime px-6 py-3 font-semibold text-plum">
+            Reserve a table
+          </Link>
+          <Link href="/events" className="rounded-full border border-line px-6 py-3 font-semibold">
+            All events
+          </Link>
         </div>
       </section>
       <JsonLd data={eventJsonLd(e)} />

@@ -17,7 +17,7 @@ export default function Page() {
           ))}
         </div>
       </section>
-      <JsonLd data={events.map(eventJsonLd)} />
+      <JsonLd data={events.map((e) => eventJsonLd(e))} />
     </>
   );
 }

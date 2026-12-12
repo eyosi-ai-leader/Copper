@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 const times = ["5:00 pm", "6:00 pm", "7:00 pm", "8:00 pm", "9:00 pm"];
 const guests = ["2", "3", "4", "5–8"];
@@ -19,7 +19,11 @@ function Field({ label, error, className = "", children }) {
 
 export default function BookingForm() {
   const [state, setState] = useState({ loading: false, ok: false, message: "", errors: {} });
-  const today = new Date().toISOString().slice(0, 10);
+  const [today, setToday] = useState(undefined);
+
+  useEffect(() => {
+    setToday(new Date().toISOString().slice(0, 10));
+  }, []);
 
   async function onSubmit(e) {
     e.preventDefault();

@@ -28,7 +28,7 @@ export default function Home() {
       <Gallery />
       <Faq />
       <Booking />
-      <JsonLd data={barJsonLd} />
+      <JsonLd data={barJsonLd()} />
     </>
   );
 }

@@ -11,7 +11,10 @@ export default function Footer() {
           </Link>
           <p className="mt-2 opacity-75">{site.address}</p>
           <p className="opacity-75">
-            <a href={`mailto:${site.email}`} className="hover:underline">{site.email}</a> · {site.phone}
+            <a href={`mailto:${site.email}`} className="hover:underline">
+              {site.email}
+            </a>{" "}
+            · {site.phone}
           </p>
         </div>
         <div className="opacity-75">
@@ -22,7 +25,7 @@ export default function Footer() {
           </p>
           <p className="mt-2">Please drink responsibly. 21+ after 9 pm.</p>
           <p className="mt-2">
-            © {new Date().getFullYear()} {site.name} ·{" "}
+            © {site.year} {site.name} ·{" "}
             <Link href="/privacy" className="hover:underline">Privacy</Link>
           </p>
         </div>

@@ -1,5 +1,6 @@
 export const site = {
   name: "Copper & Hop",
+  year: 2026,
   tagline: "Stirred upstairs. Brewed below.",
   description:
     "A cocktail room above a working brewery. Order a hand-stirred classic, then walk downstairs and watch your pint being made.",
