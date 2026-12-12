@@ -7,7 +7,9 @@ import MenuTabs from "@/components/sections/MenuTabs";
 import Events from "@/components/sections/Events";
 import Shop from "@/components/sections/Shop";
 import HappyHour from "@/components/sections/HappyHour";
+import Gallery from "@/components/sections/Gallery";
 import Faq from "@/components/sections/Faq";
+import Booking from "@/components/sections/Booking";
 
 export default function Home() {
   return (
@@ -21,8 +23,9 @@ export default function Home() {
       <Events />
       <Shop />
       <HappyHour />
+      <Gallery />
       <Faq />
-      {/* next: Gallery, Booking, Footer, AgeGate, MobileBar */}
+      <Booking />
     </>
   );
 }

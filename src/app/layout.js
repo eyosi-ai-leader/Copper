@@ -3,6 +3,9 @@ import "./globals.css";
 import { site } from "@/data/site";
 import { CartProvider } from "@/context/CartContext";
 import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
+import MobileBar from "@/components/layout/MobileBar";
+import AgeGate from "@/components/features/AgeGate";
 
 const fraunces = Fraunces({ subsets: ["latin"], variable: "--font-fraunces", display: "swap" });
 const instrument = Instrument_Sans({ subsets: ["latin"], variable: "--font-instrument", display: "swap" });
@@ -12,7 +15,6 @@ export const metadata = {
   description: site.description,
 };
 
-// runs before first paint so there is no light/dark flash
 const themeScript = `(function(){try{var t=localStorage.getItem('theme');if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.dataset.theme=t}catch(e){}})()`;
 
 export default function RootLayout({ children }) {
@@ -23,8 +25,11 @@ export default function RootLayout({ children }) {
       </head>
       <body className="bg-bg font-sans text-ink antialiased">
         <CartProvider>
+          <AgeGate />
           <Header />
           <main>{children}</main>
+          <Footer />
+          <MobileBar />
         </CartProvider>
       </body>
     </html>
