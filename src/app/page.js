@@ -10,6 +10,8 @@ import HappyHour from "@/components/sections/HappyHour";
 import Gallery from "@/components/sections/Gallery";
 import Faq from "@/components/sections/Faq";
 import Booking from "@/components/sections/Booking";
+import JsonLd from "@/components/seo/JsonLd";
+import { barJsonLd } from "@/lib/seo";
 
 export default function Home() {
   return (
@@ -26,6 +28,7 @@ export default function Home() {
       <Gallery />
       <Faq />
       <Booking />
+      <JsonLd data={barJsonLd} />
     </>
   );
 }

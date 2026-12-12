@@ -1,10 +1,15 @@
-export const metadata = { title: "About" };
+import PageHeader from "@/components/layout/PageHeader";
+import Story from "@/components/sections/Story";
+import Gallery from "@/components/sections/Gallery";
+
+export const metadata = { title: "About", description: "The story behind Copper & Hop." };
 
 export default function Page() {
   return (
-    <section className="mx-auto max-w-6xl px-6 py-24">
-      <h1 className="font-display text-5xl font-extrabold">About</h1>
-      <p className="mt-4 text-mute">Coming soon.</p>
-    </section>
+    <>
+      <PageHeader title="About us" />
+      <Story />
+      <Gallery />
+    </>
   );
 }

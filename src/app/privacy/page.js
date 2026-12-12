@@ -1,10 +1,15 @@
+import PageHeader from "@/components/layout/PageHeader";
+
 export const metadata = { title: "Privacy policy" };
 
 export default function Page() {
   return (
-    <section className="mx-auto max-w-6xl px-6 py-24">
-      <h1 className="font-display text-5xl font-extrabold">Privacy policy</h1>
-      <p className="mt-4 text-mute">Coming soon.</p>
-    </section>
+    <>
+      <PageHeader title="Privacy policy" />
+      <section className="mx-auto max-w-3xl space-y-4 px-6 py-16 text-mute">
+        <p>Replace this text with your own policy. Cover what you collect (booking details, newsletter emails, cart data stored in the browser), why, how long you keep it, and how people can ask for it to be deleted.</p>
+        <p>Have a lawyer or a trusted template provider review the final text for your country.</p>
+      </section>
+    </>
   );
 }
