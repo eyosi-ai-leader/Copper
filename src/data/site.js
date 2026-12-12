@@ -15,8 +15,7 @@ export const site = {
     line1: "Stirred upstairs.",
     line2: "Brewed below.",
   },
-
-    story: {
+  story: {
     title: "Two rooms, one very long night.",
     text: "Copper & Hop began with a second-hand brew kettle and a stack of old cocktail manuals. Today the bar pours twelve house cocktails and the brewery fills eight taps, all made within thirty steps of each other.",
     quote:
@@ -35,5 +34,4 @@ export const site = {
     "Live music Fridays",
     "Dog-friendly taproom",
   ],
-  
 };

@@ -1,3 +1,7 @@
+export function money(n) {
+  return `$${Number.isInteger(n) ? n : n.toFixed(2)}`;
+}
+
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
 // reads the parts straight from the string, so the day never shifts with time zones
