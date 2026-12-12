@@ -1,0 +1,19 @@
+:root {
+  --bg: #fff1e0;
+  --bg2: #ffdcc2;
+  --ink: #1a0b2e;
+  --mute: #6b5a82;
+  --accent: #d3125e;
+  --card: #fff8ef;
+  --line: rgba(26, 11, 46, 0.2);
+}
+
+[data-theme="dark"] {
+  --bg: #170a2c;
+  --bg2: #22104a;
+  --ink: #fff1e0;
+  --mute: #c0aee0;
+  --accent: #ff5c8a;
+  --card: #2c1760;
+  --line: rgba(255, 241, 224, 0.2);
+}

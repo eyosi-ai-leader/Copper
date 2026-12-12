@@ -1,0 +1,16 @@
+@keyframes rise {
+  0%   { transform: translateY(0); opacity: 0; }
+  15%  { opacity: 0.8; }
+  100% { transform: translateY(-190px); opacity: 0; }
+}
+
+@keyframes slide {
+  to { transform: translateX(-50%); }
+}
+
+.bubble { animation: rise 5s linear infinite; opacity: 0; }
+.ticker-track { animation: slide 32s linear infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .bubble, .ticker-track { animation: none; }
+}
