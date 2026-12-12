@@ -1,8 +1,8 @@
 import Link from "next/link";
-import { site } from "@/data/site";
 import { nav } from "@/data/nav";
 import Button from "@/components/ui/Button";
 import ThemeToggle from "./ThemeToggle";
+import CartButton from "@/components/features/CartButton";
 
 export default function Header() {
   return (
@@ -12,7 +12,7 @@ export default function Header() {
           Copper <i className="font-normal text-pink">&amp;</i> Hop
         </Link>
 
-        <nav className="flex items-center gap-6">
+        <nav className="flex items-center gap-4 sm:gap-6">
           {nav.map((item) => (
             <Link
               key={item.href}
@@ -23,6 +23,7 @@ export default function Header() {
             </Link>
           ))}
           <ThemeToggle />
+          <CartButton />
           <Button href="/#book" className="!px-5 !py-2 text-[15px]">
             Book a table
           </Button>

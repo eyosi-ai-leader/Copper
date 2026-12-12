@@ -1,6 +1,7 @@
 import { Fraunces, Instrument_Sans } from "next/font/google";
 import "./globals.css";
 import { site } from "@/data/site";
+import { CartProvider } from "@/context/CartContext";
 import Header from "@/components/layout/Header";
 
 const fraunces = Fraunces({ subsets: ["latin"], variable: "--font-fraunces", display: "swap" });
@@ -21,8 +22,10 @@ export default function RootLayout({ children }) {
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body className="bg-bg font-sans text-ink antialiased">
-        <Header />
-        <main>{children}</main>
+        <CartProvider>
+          <Header />
+          <main>{children}</main>
+        </CartProvider>
       </body>
     </html>
   );
